@@ -3,6 +3,7 @@
 ## Network
 ### 01. Get the list of the network interfaces of the machine without displaying any detail for these interfaces. Only the list of names.
 **Answer**
+    ifconfig -l | tr " " "\n"
 ### 02. Identify and display the Ethernet interface characteristics:
 ### - 02(a). Identify broadcast address
 **Answer**
