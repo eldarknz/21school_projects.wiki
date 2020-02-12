@@ -2,7 +2,7 @@
 ***
 ### [Network](https://github.com/eldarknz/21school_projects/wiki/Init-21-project#Network)
 ***
-### [Network](https://github.com/eldarknz/21school_projects/wiki/Init-21-project#System)
+### [System](https://github.com/eldarknz/21school_projects/wiki/Init-21-project#System)
 ***
-### [Network](https://github.com/eldarknz/21school_projects/wiki/Init-21-project#Scripts)
+### [Scripts](https://github.com/eldarknz/21school_projects/wiki/Init-21-project#Scripts)
 
