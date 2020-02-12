@@ -1,1 +1,0 @@
-[Home](https://github.com/eldarknz/21school_projects/wiki)
