@@ -4,9 +4,9 @@
 ### 01. Get the list of the network interfaces of the machine without displaying any detail for these interfaces. Only the list of names.
 **Answer**
 ### 02. Identify and display the Ethernet interface characteristics:
-### --- 02(a). Identify broadcast address
+### * 02(a). Identify broadcast address
 **Answer**
-### --- 02(b). Identify all IP adresses which are part of the same subnet
+### * 02(b). Identify all IP adresses which are part of the same subnet
 **Answer**
 ### 03. Identify the MAC address of the Wi-Fi card
 **Answer**
