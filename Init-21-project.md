@@ -6,6 +6,13 @@ Answer
 ```bash
 ifconfig -l | tr " " "\n"
 ```
+_Explanation_
+
+> The `ifconfig` utility is used to assign an address to a network interface and/or configure network interface parameters.
+
+> The `-l` flag may be used to list all available interfaces on the system, with no other additional information.  Use of this flag is mutually exclusive with all other flags and commands, except for `-d` (only list interfaces that are down) and `-u` (only list interfaces that are up).
+
+> The `tr` utility copies the standard input to the standard output with substitution or deletion of selected characters.
 ### 02. Identify and display the Ethernet interface characteristics:
 ### - 02(a). Identify broadcast address
 Answer
