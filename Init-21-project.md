@@ -2,10 +2,9 @@
 ***
 ## Network
 ### 01. Get the list of the network interfaces of the machine without displaying any detail for these interfaces. Only the list of names.
-    **Answer**
-### 02.
-    (a)
-    (b)
+**Answer**
+### 02(a).
+### 02(b).
 ### 03.
 ### 04.
 ### 05.
