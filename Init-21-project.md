@@ -101,22 +101,32 @@ _Explanation_
 ### 07. Query an external DNS server on the slash16.org domain name (ie. : google 8.8.8.8)
 Answer
 ```bash
-
+nslookup slash16.org 8.8.8.8
 ```
+_Explanation_
+
+> `nslookup` see the answer to question №05.
+
+> `8.8.8.8` is the DNS address of Google. More information in `man nslookup`.
+
 ### 08. Find the provider of slash16.org
 Answer
-```bash
 
+> At first we need to find out IP address of slash16.org.
+```bash
+nslookup slash16.org | grep Address | sed -n 2p | awk '{print $2}'
 ```
+> The we can use `whois [ip address]` in Terminal to find out the provider by IP address.
+
 ### 09. Find the external IP of 42.fr
 Answer
 ```bash
-
+nslookup 42.fr | grep Address | awk '{if(NR>1)print $2}'
 ```
 ### 10. Identify the network devices between your computer and the slash16.org domain
 Answer
 ```bash
-
+traceroute slash.org
 ```
 ### 11. Use the output of the previous command to find the name and IP address of the device that makes the link between you (local network) and the outside world
 Answer
