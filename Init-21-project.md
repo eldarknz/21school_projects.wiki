@@ -19,7 +19,7 @@ Answer
 ```bash
 ifconfig | grep broadcast | awk '{print $6}'
 ```
-> `ifconfig` see above.
+> `ifconfig` see the answer to question №01.
 
 > `grep` - file pattern searcher. The `grep` utility searches any given input files, selecting lines that match one or more patterns.
 
@@ -28,7 +28,7 @@ ifconfig | grep broadcast | awk '{print $6}'
 ### - (b). Identify all IP adresses which are part of the same subnet
 Answer
 ```bash
-arp -a
+arp -a | awk '{print $2}' | tr -d "(" | tr -d ")"
 ```
 _Explanation_
 
@@ -39,6 +39,10 @@ _Explanation_
 > Example `arp -a` output: <br> `(192.168.20.40) at 78:7b:8a:d6:b7:e7 on en0 ifscope [ethernet]`
 
 >  192.168.20.40 - network adress <br> 78:7b:8a:d6:b7:e7 - MAC adress <br> en0 - interface id <br> ifscope - identifies that the ip address (at the beginning of the line), is routed to the en0 adapter. <br> [ethernet] - hardware
+
+> `awk` see the answer to question №02.
+
+> `tr` see the answer to question №01. The `-d` flag delete characters in string1 from the input.
 
 ### 03. Identify the MAC address of the Wi-Fi card
 Answer
@@ -51,23 +55,49 @@ _Explanation_
 
 > The `-getmacaddress` flag displays ethernet (or Wi-Fi) address for hardwareport or device specified.
 
-> `awk` see above.
+> `awk` see the answer to question №02.
 
 ### 04. Identifiy the default gateway in the routing table
 Answer
 ```bash
-
+netstat -nr | grep default | head -1 | awk '{print $2}'
 ```
+_Explanation_
+
+> The `netstat` command symbolically displays the contents of network-related data structures.
+
+> The `-n` flag show network addresses as numbers (normally netstat interprets addresses and attempts to display them symbolically).  This option may be used with any of the display formats.
+
+> The `-r` flag show the routing tables.
+
+> `grep` see the answer to question №02.
+
+> `head` command display first lines of a file. This filter displays the first count lines or bytes of each of the specified files, or of the standard input if no files are specified.  If count is omitted it defaults to 10.
+
+> `awk` see the answer to question №02.
+
 ### 05. Identify the IP address of the DNS that responds to the following url: slash16.org
 Answer
 ```bash
-
+nslookup slash16.org | grep Server: | awk '{print $2}'
 ```
+_Explanation_
+
+> `nslookup` is a network administration command-line tool available in many computer operating systems for querying the Domain Name System (DNS) to obtain domain name or IP address mapping, or other DNS records. The name "nslookup" means "name server lookup".
+
+> `grep` see the answer to question №02.
+
+> `awk` see the answer to question №02.
+
 ### 06. Get the complete path of the file that contains the IP address of the DNS server you’re using
 Answer
 ```bash
-
+/etc/resolv.conf
 ```
+_Explanation_
+
+> `resolv.conf` — configuration file contains information that allows the computer to convert alphanumeric domain names to digital IP addresses.
+
 ### 07. Query an external DNS server on the slash16.org domain name (ie. : google 8.8.8.8)
 Answer
 ```bash
