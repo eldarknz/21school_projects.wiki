@@ -6,4 +6,31 @@ Answer
 docker-machine create -d virtualbox Char
 ```
 _Explanation_
+
 [docker-machine create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
+
+How to check result?
+```bash
+docker-machine ls
+```
+### 02. Get the IP address of the Char virtual machine.
+Answer
+```bash
+docker-machine ip Char
+```
+_Explanation_
+
+[docker-machine ip | Docker Documentation](https://docs.docker.com/machine/reference/ip/)
+
+### 03. Define the variables needed by your virtual machine Char in the general env of your
+terminal, so that you can run the docker ps command without errors. You have
+to fix all four environment variables with one command, and you are not allowed
+to use your shell’s builtin to set these variables by hand.
+Anser
+```bash
+eval $(docker-machine env Char)
+```
+How to check result?
+```bash
+docker-machine ls
+```
