@@ -59,9 +59,11 @@ Answer
 docker run hello-world
 ```
 If the command is completed successfully, you will see something like the following:
-```bash
-Hello from Docker!
-This message shows that your installation appears to be working correctly.
 
-...
-```
+`Hello from Docker!`
+`This message shows that your installation appears to be working correctly.`
+
+`...`
+
+`For more examples and ideas, visit:`
+ `https://docs.docker.com/get-started/`
