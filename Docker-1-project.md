@@ -104,7 +104,4 @@ docker run -it --rm alpine /bin/sh
 
 _Explanation_
 
-> `-i` Interactive mode (Keep STDIN open even if not attached)
-> `-t` Allocate a pseudo-TTY
-> `--rm` Automatically remove the container when it exits (docker run --help)
-> Usually, an Alpine Linux image doesn't contain bash, Instead you can use `/bin/ash`, `/bin/sh`, ash or only sh.
+> `-i` Interactive mode (Keep STDIN open even if not attached) <br> `-t` Allocate a pseudo-TTY <br> `--rm` Automatically remove the container when it exits (docker run --help) <br> Usually, an Alpine Linux image doesn't contain bash, Instead you can use `/bin/ash`, `/bin/sh`, ash or only sh.
