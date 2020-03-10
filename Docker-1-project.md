@@ -89,5 +89,8 @@ docker inspect -f '{{.NetworkSettings.IPAddress}}' overlord
 ```
 or
 ```bash
-docker inspect overlord | grep IPAddress | tail -n1 | awk '{print $2}' | tr -d "\"" | tr -d ","
+docker inspect overlord | grep IPAddress | tail -n1 | awk '{print $2}' | cut -d"\"" -f2
 ```
+_Explanation_
+
+[docker inspect | Docker Documentation](https://docs.docker.com/engine/reference/commandline/inspect/)
