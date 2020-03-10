@@ -22,10 +22,7 @@ _Explanation_
 
 [docker-machine ip | Docker Documentation](https://docs.docker.com/machine/reference/ip/)
 
-### 03. Define the variables needed by your virtual machine Char in the general env of your
-terminal, so that you can run the docker ps command without errors. You have
-to fix all four environment variables with one command, and you are not allowed
-to use your shell’s builtin to set these variables by hand.
+### 03. Define the variables needed by your virtual machine Char in the general env of your terminal, so that you can run the docker ps command without errors. You have to fix all four environment variables with one command, and you are not allowed to use your shell’s builtin to set these variables by hand.
 Anser
 ```bash
 eval $(docker-machine env Char)
@@ -74,11 +71,7 @@ Then you can see the list of running containers:
 ```bash
 docker ps -a
 ```
-### 06. Launch an nginx container, available on Docker Hub, as a background task. It
-should be named overlord, be able to restart on its own, and have its 80 port
-attached to the 5000 port of Char. You can check that your container functions
-properly by visiting
-http://<ip-de-char>:5000 on your web browser.
+### 06. Launch an nginx container, available on Docker Hub, as a background task. It should be named overlord, be able to restart on its own, and have its 80 port attached to the 5000 port of Char. You can check that your container functions properly by visiting http://<ip-de-char>:5000 on your web browser.
 
 Answer
 ```bash
