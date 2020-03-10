@@ -1,4 +1,12 @@
 ## [Subject](https://github.com/eldarknz/21school_projects/blob/master/subjects/docker.en.pdf)
+## Docker installation via Homebrew
+```bash
+brew install docker docker-machine
+```
+```bash
+docker --version
+```
+
 ## How to docker
 ### 01. Create a virtual machine with docker-machine using the virtualbox driver, and named `Char`.
 
