@@ -43,6 +43,7 @@ Answer
 docker pull hello-world:latest
 ```
 _Explanation_
+
 [docker pull | Docker Documentation](https://docs.docker.com/engine/reference/commandline/pull/)
 
 How to check result?
@@ -84,4 +85,5 @@ Answer
 docker run --name overlord -d -p 5000:80 --restart=always nginx
 ```
 _Explanation_
+
 [docker run | Docker Documentation](https://docs.docker.com/engine/reference/commandline/run/)
