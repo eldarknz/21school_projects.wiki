@@ -204,3 +204,16 @@ Or you could use mysql 5.7
 docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWORD=Kerrigan -e MYSQL_DATABASE=zerglings -v hatchery:/var/lib/mysql mysql:5.7
 ```
 If you want to try alternative answer (after checking main answer) you need to recreate volume `hatchery`. In another way you can get errors.
+
+### 13. Print the environment variables of the spawning-pool container in one command,
+to be sure that you have configured your container properly.
+
+**Answer**
+```bash
+docker exec spawning-pool env
+```
+
+**Alternative answer**
+```bash
+docker inspect -f '{{.Config.Env}}' spawning-pool
+```
