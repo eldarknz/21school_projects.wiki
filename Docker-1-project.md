@@ -242,3 +242,5 @@ https://rominirani.com/docker-tutorial-series-a7e6ff90a023
 https://medium.com/bb-tutorials-and-thoughts/understanding-docker-volumes-with-an-example-d898cb5e40d7
 
 https://dker.ru/
+
+https://medium.com/@backslash112/start-a-remote-mysql-server-with-docker-quickly-9fdff22d23fd
