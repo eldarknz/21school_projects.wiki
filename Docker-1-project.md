@@ -94,3 +94,19 @@ docker inspect overlord | grep IPAddress | tail -n1 | awk '{print $2}' | cut -d"
 _Explanation_
 
 [docker inspect | Docker Documentation](https://docs.docker.com/engine/reference/commandline/inspect/)
+
+### 08. Launch a shell from an alpine container, and make sure that you can interact directly with the container via your terminal, and that the container deletes itself once the shell’s execution is done.
+
+Answer
+```bash
+docker run -it --rm alpine /bin/sh
+```
+
+_Explanation_
+
+```
+-i Interactive mode (Keep STDIN open even if not attached)
+-t Allocate a pseudo-TTY
+--rm Automatically remove the container when it exits (docker run --help)
+Usually, an Alpine Linux image doesn't contain bash, Instead you can use /bin/ash, /bin/sh, ash or only sh.
+```
