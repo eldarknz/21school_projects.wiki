@@ -49,3 +49,17 @@ How to check result?
 ```bash
 docker images
 ```
+or
+```bash
+docker image ls
+```
+### 05. Launch the hello-world container, and make sure that it prints its welcome message, then leaves it.
+Answer
+```bash
+docker run hello-world
+```
+If the command is completed successfully, you will see something like the following:
+`Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+...`
