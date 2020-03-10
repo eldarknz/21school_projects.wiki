@@ -226,3 +226,10 @@ IP address of the virtual machine as a URL. Congratulations, you just deployed a
 _References:_
 
 https://habr.com/ru/company/flant/blog/336654/
+https://cloud.croc.ru/blog/byt-v-teme/docker-upravlenie-dannymi/
+https://medium.com/@crmcmullen/how-to-run-mysql-in-a-docker-container-on-macos-with-persistent-local-data-58b89aec496a
+https://linux-notes.org/rabota-s-tomami-volumes-v-docker/
+https://habr.com/ru/company/ruvds/blog/438796/
+https://rominirani.com/docker-tutorial-series-a7e6ff90a023
+https://medium.com/bb-tutorials-and-thoughts/understanding-docker-volumes-with-an-example-d898cb5e40d7
+https://dker.ru/
