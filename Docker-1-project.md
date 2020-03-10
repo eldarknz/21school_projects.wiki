@@ -30,7 +30,22 @@ Anser
 ```bash
 eval $(docker-machine env Char)
 ```
+_Explanation_
+
+[docker-machine create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
 How to check result?
 ```bash
 docker-machine ls
+```
+### 04. Get the hello-world container from the Docker Hub, where it’s available.
+Answer
+```bash
+docker pull hello-world:latest
+```
+_Explanation_
+[docker pull | Docker Documentation](https://docs.docker.com/engine/reference/commandline/pull/)
+
+How to check result?
+```bash
+docker images
 ```
