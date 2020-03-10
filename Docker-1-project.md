@@ -1,6 +1,7 @@
 ## [Subject](https://github.com/eldarknz/21school_projects/blob/master/subjects/docker.en.pdf)
 ## How to docker
-### 01. Create a virtual machine with docker-machine using the virtualbox driver, and named Char.
+### 01. Create a virtual machine with docker-machine using the virtualbox driver, and named `Char`.
+
 Answer
 ```bash
 docker-machine create -d virtualbox Char
@@ -13,7 +14,8 @@ How to check result?
 ```bash
 docker-machine ls
 ```
-### 02. Get the IP address of the Char virtual machine.
+### 02. Get the IP address of the `Char` virtual machine.
+
 Answer
 ```bash
 docker-machine ip Char
@@ -22,8 +24,9 @@ _Explanation_
 
 [docker-machine ip | Docker Documentation](https://docs.docker.com/machine/reference/ip/)
 
-### 03. Define the variables needed by your virtual machine Char in the general env of your terminal, so that you can run the docker ps command without errors. You have to fix all four environment variables with one command, and you are not allowed to use your shell’s builtin to set these variables by hand.
-Anser
+### 03. Define the variables needed by your virtual machine `Char` in the general env of your terminal, so that you can run the docker ps command without errors. You have to fix all four environment variables with one command, and you are not allowed to use your shell’s builtin to set these variables by hand.
+
+Answer
 ```bash
 eval $(docker-machine env Char)
 ```
@@ -35,6 +38,7 @@ How to check result?
 docker-machine ls
 ```
 ### 04. Get the hello-world container from the Docker Hub, where it’s available.
+
 Answer
 ```bash
 docker pull hello-world:latest
@@ -52,6 +56,7 @@ or
 docker image ls
 ```
 ### 05. Launch the hello-world container, and make sure that it prints its welcome message, then leaves it.
+
 Answer
 ```bash
 docker run hello-world
@@ -71,7 +76,7 @@ Then you can see the list of running containers:
 ```bash
 docker ps -a
 ```
-### 06. Launch an nginx container, available on Docker Hub, as a background task. It should be named overlord, be able to restart on its own, and have its 80 port attached to the 5000 port of Char. You can check that your container functions properly by visiting http://<ip-de-char>:5000 on your web browser.
+### 06. Launch an nginx container, available on Docker Hub, as a background task. It should be named `overlord`, be able to restart on its own, and have its 80 port attached to the 5000 port of `Char`. You can check that your container functions properly by visiting http://<ip-de-char>:5000 on your web browser.
 
 Answer
 ```bash
@@ -95,7 +100,7 @@ _Explanation_
 
 [docker inspect | Docker Documentation](https://docs.docker.com/engine/reference/commandline/inspect/)
 
-### 08. Launch a shell from an alpine container, and make sure that you can interact directly with the container via your terminal, and that the container deletes itself once the shell’s execution is done.
+### 08. Launch a shell from an `alpine` container, and make sure that you can interact directly with the container via your terminal, and that the container deletes itself once the shell’s execution is done.
 
 Answer
 ```bash
@@ -130,7 +135,7 @@ gcc --version
 
 > `build-essential` contains a list of packages which are essential for building Ubuntu packages including gcc compiler, make and other required tools.
 
-### 10. Create a volume named hatchery.
+### 10. Create a volume named `hatchery`.
 
 Answer
 ```bash
@@ -153,4 +158,4 @@ docker volume ls
 
 [docker volume ls | Docker Documentation (https://docs.docker.com/engine/reference/commandline/volume_ls/)
 
-### 12. Launch a mysql container as a background task. It should be able to restart on its own in case of error, and the root password of the database should be Kerrigan. You will also make sure that the database is stored in the hatchery volume, that the container directly creates a database named zerglings, and that the container itself is named `spawning-pool`.
+### 12. Launch a mysql container as a background task. It should be able to restart on its own in case of error, and the root password of the database should be `Kerrigan`. You will also make sure that the database is stored in the `hatchery` volume, that the container directly creates a database named `zerglings`, and that the container itself is named `spawning-pool`.
