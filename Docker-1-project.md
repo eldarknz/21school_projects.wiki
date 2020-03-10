@@ -73,3 +73,12 @@ Then you can see the list of running containers:
 ```bash
 docker ps -a
 ```
+### 06. Launch an nginx container, available on Docker Hub, as a background task. It
+should be named overlord, be able to restart on its own, and have its 80 port
+attached to the 5000 port of Char. You can check that your container functions
+properly by visiting
+http://<ip-de-char>:5000 on your web browser.
+Answer
+docker run --name overlord -d -p 5000:80 --restart=always nginx
+_Explanation_
+[docker run | Docker Documentation](https://docs.docker.com/engine/reference/commandline/run/)
