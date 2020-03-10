@@ -187,6 +187,12 @@ docker run --help:
 
 [Wordpress latest does not works with MySQL lastest container:](https://github.com/docker-library/wordpress/issues/313)
 
-MySQL 8 changed the password authentication method. You're looking for the mysql_native_password plugin [https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html](https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html)
+MySQL 8 changed the password authentication method. You're looking for the mysql_native_password plugin [https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html](https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html), [https://dev.mysql.com/doc/mysql-installation-excerpt/8.0/en/docker-mysql-getting-started.html](https://dev.mysql.com/doc/mysql-installation-excerpt/8.0/en/docker-mysql-getting-started.html)
 
 Or you could use mysql 5.7
+
+Alternative answer
+```bash
+docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWORD=Kerrigan -e MYSQL_DATABASE=zerglings -v hatchery:/var/lib/mysql mysql:5.7
+```
+If you want to try alternative answer (after checking main answer) you need to recreate volume `hatchery`. In another way you can get errors.
