@@ -173,16 +173,16 @@ docker run --help:
 
 > `-e`, `--env list` — Set environment variables.
 
-[Docker MySQL Persistence (Tech Tip #83):](http://blog.arungupta.me/docker-mysql-persistence/)
+[How to Run MySQL in a Docker Container on macOS with Persistent Local Data:](https://medium.com/@crmcmullen/how-to-run-mysql-in-a-docker-container-on-macos-with-persistent-local-data-58b89aec496a)
 
 > `/var/lib/mysql` is the default directory where MySQL container writes its files.
 
 [mysql | Docker Documentation:](https://hub.docker.com/_/mysql)
 
->```MYSQL_ROOT_PASSWORD```<br>
+>`MYSQL_ROOT_PASSWORD`<br>
 >This variable is mandatory and specifies the password that will be set for the MySQL root superuser account.
 
->```MYSQL_DATABASE```<br>
+>`MYSQL_DATABASE`<br>
 >This variable is optional and allows you to specify the name of a database to be created on image startup. If a user/password was supplied (see below) then that user will be granted superuser access (corresponding to GRANT ALL) to this database.
 
 [Wordpress latest does not works with MySQL lastest container:](https://github.com/docker-library/wordpress/issues/313)
