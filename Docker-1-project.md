@@ -159,3 +159,38 @@ docker volume ls
 [docker volume ls | Docker Documentation (https://docs.docker.com/engine/reference/commandline/volume_ls/)
 
 ### 12. Launch a mysql container as a background task. It should be able to restart on its own in case of error, and the root password of the database should be `Kerrigan`. You will also make sure that the database is stored in the `hatchery` volume, that the container directly creates a database named `zerglings`, and that the container itself is named `spawning-pool`.
+
+Answer
+```bash
+docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWORD=Kerrigan -e MYSQL_DATABASE=zerglings -v hatchery:/var/lib/mysql mysql --default-authentication-plugin=mysql_native_password
+```
+
+_Explanation_
+
+```bash
+docker run --help:
+```
+
+> `-e`, `--env list` — Set environment variables.
+
+[Docker MySQL Persistence (Tech Tip #83): (http://blog.arungupta.me/docker-mysql-persistence/)
+
+> `/var/lib/mysql` is the default directory where MySQL container writes its files.
+
+[mysql | Docker Documentation: (https://hub.docker.com/_/mysql)
+
+```
+MYSQL_ROOT_PASSWORD
+```
+This variable is mandatory and specifies the password that will be set for the MySQL root superuser account.
+
+```
+MYSQL_DATABASE
+```
+This variable is optional and allows you to specify the name of a database to be created on image startup. If a user/password was supplied (see below) then that user will be granted superuser access (corresponding to GRANT ALL) to this database.
+
+[Wordpress latest does not works with mysql latest container: (https://github.com/docker-library/wordpress/issues/313)
+
+MySQL 8 changed the password authentication method. You're looking for the mysql_native_password plugin [https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html (https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html)
+
+Or you could use mysql 5.7
