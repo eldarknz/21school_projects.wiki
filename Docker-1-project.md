@@ -111,5 +111,21 @@ _Explanation_
 Answer
 ```bash
 apt-get update -y && apt-get upgrade -y
-apt-get install build-essential
+apt-get install build-essential -y
+apt-get install git vim -y
 ```
+
+_Explanation_
+
+First, run the container:
+```bash
+docker run -it debian bash
+```
+
+How to check result?
+```bash
+gcc --version
+```
+[InstallingCompilers:](https://help.ubuntu.com/community/InstallingCompilers)
+
+> `build-essential` contains a list of packages which are essential for building Ubuntu packages including gcc compiler, make and other required tools.
