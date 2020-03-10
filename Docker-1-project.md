@@ -184,10 +184,8 @@ MYSQL_ROOT_PASSWORD
 ```
 This variable is mandatory and specifies the password that will be set for the MySQL root superuser account.
 
-```
-MYSQL_DATABASE
-```
-This variable is optional and allows you to specify the name of a database to be created on image startup. If a user/password was supplied (see below) then that user will be granted superuser access (corresponding to GRANT ALL) to this database.
+>```MYSQL_DATABASE```
+>This variable is optional and allows you to specify the name of a database to be created on image startup. If a user/password was supplied (see below) then that user will be granted superuser access (corresponding to GRANT ALL) to this database.
 
 [Wordpress latest does not works with MySQL lastest container:](https://github.com/docker-library/wordpress/issues/313)
 
