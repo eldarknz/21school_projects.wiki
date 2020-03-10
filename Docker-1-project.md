@@ -126,6 +126,21 @@ How to check result?
 ```bash
 gcc --version
 ```
-[InstallingCompilers:](https://help.ubuntu.com/community/InstallingCompilers)
+[InstallingCompilers](https://help.ubuntu.com/community/InstallingCompilers)
 
 > `build-essential` contains a list of packages which are essential for building Ubuntu packages including gcc compiler, make and other required tools.
+
+### 10. Create a volume named hatchery.
+
+Answer
+```bash
+docker volume create --name hatchery
+```
+_Explanation_
+
+[docker volume create | Docker Documentation (https://docs.docker.com/engine/reference/commandline/volume_create/)
+
+How to check result?
+```bash
+docker volume ls
+```
