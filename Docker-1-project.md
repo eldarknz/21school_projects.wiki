@@ -6,5 +6,4 @@ Answer
 docker-machine create -d virtualbox Char
 ```
 _Explanation_
-
 [docker-machine create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
