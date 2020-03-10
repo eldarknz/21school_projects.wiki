@@ -144,3 +144,14 @@ How to check result?
 ```bash
 docker volume ls
 ```
+### 11. List all the Docker volumes created on the machine. Remember. VOLUMES.
+
+Answer
+```bash
+docker volume ls
+```
+
+[docker volume ls | Docker Documentation (https://docs.docker.com/engine/reference/commandline/volume_ls/)
+
+### 12. Launch a mysql container as a background task. It should be able to restart on its own in case of error, and the root password of the database should be Kerrigan. You will also make sure that the database is stored in the hatchery volume, that the container directly creates a database named zerglings, and that the container
+itself is named `spawning-pool`.
