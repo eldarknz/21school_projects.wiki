@@ -80,3 +80,14 @@ docker run --name overlord -d -p 5000:80 --restart=always nginx
 _Explanation_
 
 [docker run | Docker Documentation](https://docs.docker.com/engine/reference/commandline/run/)
+
+### 07. Get the internal IP address of the overlord container without starting its shell and in one command.
+
+Answer
+```bash
+docker inspect -f '{{.NetworkSettings.IPAddress}}' overlord
+```
+or
+```bash
+docker inspect overlord | grep IPAddress | tail -n1 | awk '{print $2}' | tr -d "\"" | tr -d ","
+```
