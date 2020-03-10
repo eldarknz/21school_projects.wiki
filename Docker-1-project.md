@@ -105,3 +105,11 @@ docker run -it --rm alpine /bin/sh
 _Explanation_
 
 > `-i` Interactive mode (Keep STDIN open even if not attached) <br> `-t` Allocate a pseudo-TTY <br> `--rm` Automatically remove the container when it exits (docker run --help) <br> Usually, an Alpine Linux image doesn't contain bash, Instead you can use `/bin/ash`, `/bin/sh`, ash or only sh.
+
+### 09. From the shell of a debian container, install via the container’s package manager everything you need to compile C source code and push it onto a git repo (of course, make sure before that the package manager and the packages already in the container are updated). For this exercise, you should only specify the commands to be run directly in the container.
+
+Answer
+```bash
+apt-get update -y && apt-get upgrade -y
+apt-get install build-essential
+```
