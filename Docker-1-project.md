@@ -69,3 +69,7 @@ This message shows that your installation appears to be working correctly.
 For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
+Then you can see the list of running containers:
+```bash
+docker ps -a
+```
