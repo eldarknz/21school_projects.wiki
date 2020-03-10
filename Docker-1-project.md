@@ -143,7 +143,7 @@ docker volume create --name hatchery
 ```
 _Explanation_
 
-[docker volume create | Docker Documentation (https://docs.docker.com/engine/reference/commandline/volume_create/)
+[docker volume create | Docker Documentation](https://docs.docker.com/engine/reference/commandline/volume_create/)
 
 How to check result?
 ```bash
@@ -173,11 +173,11 @@ docker run --help:
 
 > `-e`, `--env list` — Set environment variables.
 
-[Docker MySQL Persistence (Tech Tip #83): (http://blog.arungupta.me/docker-mysql-persistence/)
+[Docker MySQL Persistence (Tech Tip #83):](http://blog.arungupta.me/docker-mysql-persistence/)
 
 > `/var/lib/mysql` is the default directory where MySQL container writes its files.
 
-[mysql | Docker Documentation: (https://hub.docker.com/_/mysql)
+[mysql | Docker Documentation:](https://hub.docker.com/_/mysql)
 
 ```
 MYSQL_ROOT_PASSWORD
@@ -189,8 +189,8 @@ MYSQL_DATABASE
 ```
 This variable is optional and allows you to specify the name of a database to be created on image startup. If a user/password was supplied (see below) then that user will be granted superuser access (corresponding to GRANT ALL) to this database.
 
-[Wordpress latest does not works with mysql latest container: (https://github.com/docker-library/wordpress/issues/313)
+[Wordpress latest does not works with MySQL lastest container:](https://github.com/docker-library/wordpress/issues/313)
 
-MySQL 8 changed the password authentication method. You're looking for the mysql_native_password plugin [https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html (https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html)
+MySQL 8 changed the password authentication method. You're looking for the mysql_native_password plugin [https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html](https://dev.mysql.com/doc/refman/8.0/en/native-pluggable-authentication.html)
 
 Or you could use mysql 5.7
