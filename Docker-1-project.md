@@ -272,7 +272,15 @@ _Explanation_
 > ```
 > The `-f` or `--follow` option will show live log output.
 
-### 17. Display all the currently active containers on the `Char` virtual machine..
+### 17. Display all the currently active containers on the `Char` virtual machine.
+
+**Answer**
+
+```bash
+docker ps
+```
+
+### 18. Relaunch the overlord container.
 
 **Answer**
 
