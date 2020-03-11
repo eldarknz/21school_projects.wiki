@@ -358,7 +358,7 @@ or
 curl $(docker-machine ip Char):3000
 ```
 
-### 20. Create a local swarm, the Char virtual machine should be its manager.
+### 20. Create a local swarm, the `Char` virtual machine should be its manager.
 
 **Answer**
 docker swarm init --advertise-addr $(docker-machine ip Char)
@@ -370,6 +370,15 @@ _Explanation_
 > `--advertise-addr` - address other nodes in the Docker swarm use to connect into your node. You need to provide an IP address of your host, or a network interface which Docker will use to lookup your IP address.
 
 [Whats docker swarm --advertise-addr?](https://boxboat.com/2016/08/17/whats-docker-swarm-advertise-addr/)
+
+### 21. Create another virtual machine with docker-machine using the `virtualbox` driver, and name it `Aiur`.
+
+**Answer**
+docker-machine create -d virtualbox Aiur
+
+_Explanation_
+
+[docker create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
 
 ***
 _References:_
