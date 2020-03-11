@@ -219,8 +219,7 @@ docker exec spawning-pool env
 docker inspect -f '{{.Config.Env}}' spawning-pool
 ```
 
-### 14. Launch a `wordpress` container as a background task, just for fun. The container should be named `lair`, its 80 port should be bound to the 8080 port of the virtual machine, and it should be able to use the `spawning-pool` container as a database service. You can try to access `lair` on your machine via a web browser, with the
-IP address of the virtual machine as a URL. Congratulations, you just deployed a functional Wordpress website in two commands!
+### 14. Launch a `wordpress` container as a background task, just for fun. The container should be named `lair`, its 80 port should be bound to the 8080 port of the virtual machine, and it should be able to use the `spawning-pool` container as a database service. You can try to access `lair` on your machine via a web browser, with the IP address of the virtual machine as a URL. Congratulations, you just deployed a functional Wordpress website in two commands!
 
 **Answer**
 
@@ -241,6 +240,14 @@ We connecting wordpress container with mysql container using bridge networks.
 [Bridge networks | Docker Documentation](https://docs.docker.com/network/bridge/)
 
 ### 15. Launch a `phpmyadmin` container as a background task. It should be named `roach-warden`, its 80 port should be bound to the 8081 port of the virtual machine and it should be able to explore the database stored in the `spawning-pool` container.
+
+**Answer**
+
+About the network, see task 14 above.
+
+```bash
+docker run -d --name roach-warden --network=appnet -p 8081:80 phpmyadmin/phpmyadmin
+```
 
 ***
 _References:_
