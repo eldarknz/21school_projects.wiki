@@ -226,8 +226,8 @@ IP address of the virtual machine as a URL. Congratulations, you just deployed a
 **Answer**
 
 ```bash
-docker network create appnet<br>
-docker run -d --name lair --network appnet -p 8080:80 wordpress<br>
+docker network create appnet
+docker run -d --name lair --network appnet -p 8080:80 wordpress
 docker network connect appnet spawning-pool
 ```
 
