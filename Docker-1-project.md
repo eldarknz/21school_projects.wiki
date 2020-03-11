@@ -207,8 +207,7 @@ docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWOR
 ```
 If you want to try alternative answer (after checking main answer) you need to recreate volume `hatchery`. In another way you can get errors.
 
-### 13. Print the environment variables of the spawning-pool container in one command,
-to be sure that you have configured your container properly.
+### 13. Print the environment variables of the `spawning-pool` container in one command, to be sure that you have configured your container properly.
 
 **Answer**
 ```bash
@@ -220,7 +219,7 @@ docker exec spawning-pool env
 docker inspect -f '{{.Config.Env}}' spawning-pool
 ```
 
-### 14. Launch a wordpress container as a background task, just for fun. The container should be named lair, its 80 port should be bound to the 8080 port of the virtual machine, and it should be able to use the spawning-pool container as a database service. You can try to access lair on your machine via a web browser, with the
+### 14. Launch a `wordpress` container as a background task, just for fun. The container should be named `lair`, its 80 port should be bound to the 8080 port of the virtual machine, and it should be able to use the `spawning-pool` container as a database service. You can try to access `lair` on your machine via a web browser, with the
 IP address of the virtual machine as a URL. Congratulations, you just deployed a functional Wordpress website in two commands!
 
 **Answer**
