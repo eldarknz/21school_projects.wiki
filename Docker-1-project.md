@@ -361,7 +361,10 @@ curl $(docker-machine ip Char):3000
 ### 20. Create a local swarm, the `Char` virtual machine should be its manager.
 
 **Answer**
+
+```bash
 docker swarm init --advertise-addr $(docker-machine ip Char)
+```
 
 _Explanation_
 
@@ -374,11 +377,26 @@ _Explanation_
 ### 21. Create another virtual machine with docker-machine using the `virtualbox` driver, and name it `Aiur`.
 
 **Answer**
+
+```bash
 docker-machine create -d virtualbox Aiur
+```
 
 _Explanation_
 
 [docker-machine create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
+
+### 22. Turn `Aiur` into a slave of the local swarm in which Char is leader (the command to take control of `Aiur` is not requested).
+
+**Answer**
+
+```bash
+---
+```
+
+
+_Explanation_
+
 
 ***
 _References:_
