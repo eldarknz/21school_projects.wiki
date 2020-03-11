@@ -255,6 +255,23 @@ About the network, see task 14 above.
 docker run -d --name roach-warden --network=appnet -p 8081:80 phpmyadmin/phpmyadmin
 ```
 
+### 16. Look up the `spawning-pool` container’s logs in real time without running its shell.
+
+**Answer**
+
+```bash
+docker logs -f spawning-pool
+```
+_Explanation_
+
+[How do I view real time logging of Docker containers?](https://success.docker.com/article/view-realtime-container-logging)
+
+> To view the logs of a Docker container in real time, use the following command:
+> ```bash
+> docker logs -f <CONTAINER>
+> ```
+> The `-f` or `--follow` option will show live log output.
+
 ***
 _References:_
 
