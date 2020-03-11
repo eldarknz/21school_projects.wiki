@@ -241,6 +241,8 @@ We connecting wordpress container with mysql container using bridge networks.
 
 [Bridge networks | Docker Documentation](https://docs.docker.com/network/bridge/)
 
+### 15. Launch a `phpmyadmin` container as a background task. It should be named `roach-warden`, its 80 port should be bound to the 8081 port of the virtual machine and it should be able to explore the database stored in the `spawning-pool` container.
+
 ***
 _References:_
 
