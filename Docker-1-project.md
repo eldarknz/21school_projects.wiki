@@ -240,7 +240,7 @@ We connecting wordpress container with mysql container using bridge networks.
 [Bridge networks | Docker Documentation](https://docs.docker.com/network/bridge/)
 
 ```bash
-docker run --help:
+docker run --help
 ```
 
 > `--network` — Connect a container to a network.
