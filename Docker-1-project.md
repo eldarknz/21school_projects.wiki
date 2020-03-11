@@ -325,6 +325,36 @@ docker restart --help
 > Options:<br>
 >   `-t`, `--time` int   Seconds to wait for stop before killing the container (default 10)
 
+### 19. Launch a container name `Abathur`. It will be a `Python` container, 2-slim version, its `/root` folder will be bound to a HOME folder on your host, and its 3000 port will be bound to the 3000 port of your virtual machine. You will personalize this container so that you can use the `Flask` micro-framework in its latest version. You will make sure that an html page displaying "Hello World" with <h1> tags can be served by `Flask`. You will test that your container is properly set up by accessing, via curl or a web browser, the IP address of your virtual machine on the 3000 port. You will also list all the necessary commands in your repository.
+
+**Answer**
+
+```bash
+docker run -d --name Abathur -v ~/:/root -p 3000:3000 -it python:2-slim
+docker exec Abathur pip install flask
+echo 'from flask import Flask\n\napp = Flask(__name__)\n\n@app.route("/")\n@app.route("/index")\ndef index():\n    return "<h1 style=\"color: red\">Hello World!</h1>"\n\nif __name__ == "__main__":\n    app.run(host="0.0.0.0", port=3000)' > ~/app.py
+docker exec Abathur python /root/app.py
+```
+
+_Explanation_
+
+[python | Docker hub](https://hub.docker.com/_/python)
+
+[docker exec | Docker Documentation](https://docs.docker.com/engine/reference/commandline/exec/)
+
+[Flask - Quickstart](https://flask-russian-docs.readthedocs.io/ru/latest/quickstart.html)
+
+How to check result?
+
+in browser:
+
+[ip Char]:3000
+
+or 
+
+```bash
+curl $(docker-machine ip Char):3000
+```
 
 ***
 _References:_
