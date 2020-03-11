@@ -325,7 +325,7 @@ docker restart --help
 > Options:<br>
 >   `-t`, `--time` int   Seconds to wait for stop before killing the container (default 10)
 
-### 19. Launch a container name `Abathur`. It will be a `Python` container, 2-slim version, its `/root` folder will be bound to a HOME folder on your host, and its 3000 port will be bound to the 3000 port of your virtual machine. You will personalize this container so that you can use the `Flask` micro-framework in its latest version. You will make sure that an html page displaying "Hello World" with <h1> tags can be served by `Flask`. You will test that your container is properly set up by accessing, via curl or a web browser, the IP address of your virtual machine on the 3000 port. You will also list all the necessary commands in your repository.
+### 19. Launch a container name `Abathur`. It will be a `Python` container, 2-slim version, its `/root` folder will be bound to a HOME folder on your host, and its 3000 port will be bound to the 3000 port of your virtual machine. You will personalize this container so that you can use the `Flask` micro-framework in its latest version. You will make sure that an html page displaying "Hello World" with \<h1\> tags can be served by `Flask`. You will test that your container is properly set up by accessing, via curl or a web browser, the IP address of your virtual machine on the 3000 port. You will also list all the necessary commands in your repository.
 
 **Answer**
 
@@ -348,7 +348,9 @@ How to check result?
 
 in browser:
 
+```
 [ip Char]:3000
+```
 
 or 
 
