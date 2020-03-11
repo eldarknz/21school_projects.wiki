@@ -223,6 +223,23 @@ docker inspect -f '{{.Config.Env}}' spawning-pool
 ### 14. Launch a wordpress container as a background task, just for fun. The container should be named lair, its 80 port should be bound to the 8080 port of the virtual machine, and it should be able to use the spawning-pool container as a database service. You can try to access lair on your machine via a web browser, with the
 IP address of the virtual machine as a URL. Congratulations, you just deployed a functional Wordpress website in two commands!
 
+**Answer**
+
+```bash
+docker network create appnet<br>
+docker run -d --name lair --network appnet -p 8080:80 wordpress<br>
+docker network connect appnet spawning-pool
+```
+
+_Explanation_
+
+Since docker `--link` deprecated
+
+[Container links | Docker Documentation](https://docs.docker.com/network/links/)
+
+We connecting wordpress container with mysql container using bridge networks.
+
+[Bridge networks | Docker Documentation](https://docs.docker.com/network/bridge/)
 
 ***
 _References:_
@@ -244,3 +261,5 @@ https://medium.com/bb-tutorials-and-thoughts/understanding-docker-volumes-with-a
 https://dker.ru/
 
 https://medium.com/@backslash112/start-a-remote-mysql-server-with-docker-quickly-9fdff22d23fd
+
+https://docs.docker.com/network/bridge/
