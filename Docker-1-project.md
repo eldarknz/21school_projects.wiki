@@ -363,7 +363,7 @@ curl $(docker-machine ip Char):3000
 **Answer**
 docker swarm init --advertise-addr $(docker-machine ip Char)
 
-__Explanation__
+_Explanation_
 
 [Swarm tutorial | Docker Documentation](https://docs.docker.com/engine/swarm/swarm-tutorial/)
 
