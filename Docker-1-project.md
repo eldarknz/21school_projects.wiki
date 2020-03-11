@@ -378,7 +378,7 @@ docker-machine create -d virtualbox Aiur
 
 _Explanation_
 
-[docker create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
+[docker-machine create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
 
 ***
 _References:_
