@@ -358,6 +358,19 @@ or
 curl $(docker-machine ip Char):3000
 ```
 
+### 20. Create a local swarm, the Char virtual machine should be its manager.
+
+**Answer**
+docker swarm init --advertise-addr $(docker-machine ip Char)
+
+__Explanation__
+
+[Swarm tutorial | Docker Documentation](https://docs.docker.com/engine/swarm/swarm-tutorial/)
+
+> `--advertise-addr` - address other nodes in the Docker swarm use to connect into your node. You need to provide an IP address of your host, or a network interface which Docker will use to lookup your IP address.
+
+[Whats docker swarm --advertise-addr?](https://boxboat.com/2016/08/17/whats-docker-swarm-advertise-addr/)
+
 ***
 _References:_
 
@@ -380,3 +393,5 @@ https://dker.ru/
 https://medium.com/@backslash112/start-a-remote-mysql-server-with-docker-quickly-9fdff22d23fd
 
 https://docs.docker.com/network/bridge/
+
+https://habr.com/ru/company/redmadrobot/blog/318866/
