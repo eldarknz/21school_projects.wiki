@@ -280,13 +280,51 @@ _Explanation_
 docker ps
 ```
 
+_Explanation_
+
+```bash
+docker ps --help
+```
+
+> Usage:	
+> ```bash
+> docker ps [OPTIONS]
+> ```
+> List containers<br>
+><br>
+> Options:<br>
+>   -a, --all             Show all containers (default shows just running)<br>
+>   -f, --filter filter   Filter output based on conditions provided<br>
+>       --format string   Pretty-print containers using a Go template<br>
+>   -n, --last int        Show n last created containers (includes all states) (default -1)<br>
+>   -l, --latest          Show the latest created container (includes all states)<br>
+>       --no-trunc        Don't truncate output<br>
+>   -q, --quiet           Only display numeric IDs<br>
+>   -s, --size            Display total file sizes
+
 ### 18. Relaunch the overlord container.
 
 **Answer**
 
 ```bash
-docker ps
+docker restart overlord
 ```
+
+_Explanation_
+
+```bash
+docker restart --help
+```
+
+> Usage:	
+>```bash
+>docker restart [OPTIONS] CONTAINER [CONTAINER...]
+>```
+> Restart one or more containers<br>
+><br>
+> Options:<br>
+>   `-t`, `--time` int   Seconds to wait for stop before killing the container (default 10)
+
 
 ***
 _References:_
