@@ -403,7 +403,7 @@ To add a worker to this swarm, run the following command:
 
 ```
 
-Then copy `docker swarm join --token .... :2377`
+Then copy `docker swarm join --token <span>your_swarm_token</span> <span>manager_node_ip_address</span>:2377`
 
 Connect to Aiur from your local machine:
 
