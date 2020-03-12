@@ -546,7 +546,7 @@ _Explanation_
 **Answer**
 
 ```bash
-$ docker service run -d --name engineering-bay --replicas 2 --network overmind -e OS_USERNAME=root -e OS_PASSWD=123 42school/engineering-bay
+$ docker service create -d --name engineering-bay --replicas 2 --network overmind -e OS_USERNAME=root -e OS_PASSWD=123 42school/engineering-bay
 ```
 
 _Explanation_
