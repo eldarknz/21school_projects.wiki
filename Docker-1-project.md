@@ -529,6 +529,30 @@ or
 $ docker service ps [name_service]
 ```
 
+### 25. List all the services of the local swarm.
+
+**Answer**
+
+```bash
+$ docker service ls
+```
+
+_Explanation_
+
+[docker service | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service/)
+
+### 26. Launch a `42school/engineering-bay` service in two replicas and make sure that the service works properly (see the documentation provided at hub.docker.com). This service will be named `engineering-bay` and will be on the `overmind` network.
+
+**Answer**
+
+```bash
+$ docker service run -d --name engineering-bay --replicas 2 --network overmind -e OS_USERNAME=root -e OS_PASSWD=123 42school/engineering-bay
+```
+
+_Explanation_
+
+[42school/engineering-bay service | Docker hub](https://hub.docker.com/r/42school/engineering-bay)
+
 ***
 _References:_
 
