@@ -618,6 +618,34 @@ _Explanation_
 >
 > `--detach` , `-d` — Exit immediately instead of waiting for the service to converge.
 
+### 31. Force quit and delete all the services on the local swarm, in one command.
+
+**Answer**
+
+```bash
+$ docker service rm $(docker service ls -q)
+```
+
+_Explanation_
+
+[docker service rm | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_rm/)
+
+[docker service ls | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_ls/)
+
+### 32. Force quit and delete all the containers (whatever their status), in one command.
+
+**Answer**
+
+```bash
+$ docker rm -f $(docker ps -a -q)
+```
+
+_Explanation_
+
+[docker rm | Docker Documentation](https://docs.docker.com/engine/reference/commandline/rm/)
+
+[docker ps | Docker Documentation](https://docs.docker.com/engine/reference/commandline/ps/)
+
 ***
 _References:_
 
