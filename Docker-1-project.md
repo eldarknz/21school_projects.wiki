@@ -646,6 +646,32 @@ _Explanation_
 
 [docker ps | Docker Documentation](https://docs.docker.com/engine/reference/commandline/ps/)
 
+### 33. Delete all the container images stored on the Char virtual machine, in one command as well.
+
+**Answer**
+
+```bash
+$ docker rmi $(docker images -a -q)
+```
+
+_Explanation_
+
+[docker rmi | Docker Documentation](https://docs.docker.com/engine/reference/commandline/rmi/)
+
+[docker images | Docker Documentation](https://docs.docker.com/engine/reference/commandline/images/)
+
+### 34. Delete the Aiur virtual machine without using rm -rf.
+
+**Answer**
+
+```bash
+$ docker-machine rm Aiur -y
+```
+
+_Explanation_
+
+[docker-machine rm | Docker Documentation](https://docs.docker.com/machine/reference/rm/)
+
 ***
 _References:_
 
