@@ -394,18 +394,30 @@ _Explanation_
 docker swarm join-token worker
 ```
 
-Output:
+_Output:_
 
 ```bash
 To add a worker to this swarm, run the following command:
 
     docker swarm join --token SWMTKN-1-1epwmg4t2xuv0l4utxbsfs75v3c20cc7r3tw52lb5af50r6j1w-b80jah33w41d6yezxr9m6tyln 192.168.99.107:2377
 
-
 ```
 
-docker-machine ssh Aiur
+Then copy `docker swarm join --token .... :2377`
 
+Connect to Aiur from your local machine:
+
+```bash
+$ docker-machine ssh Aiur
+```
+
+Then paste the line copied above.
+
+After the command has been executed successfully, you’ll see this response:
+
+```
+This node joined a swarm as a worker.
+```
 
 
 
