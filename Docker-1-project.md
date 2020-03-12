@@ -565,10 +565,24 @@ _Explanation_
 
 [docker service ps | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_ps/)
 
-> The `name` filter matches on task names.
+[docker service logs | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_logs/)
+
+> The name filter matches on task names.
 > ```bash
 > $ docker service ps -f "name=redis.1" redis
 > ```
+
+### 28. ... Damn it, a group of zergs is attacking `orbital-command`, and shutting down the `engineering-bay` service won’t help at all... You must send a troup of Marines to eliminate the intruders. Launch a `42school/marine-squad` in two replicas, and make sure that the service works properly (see the documentation provided at hub.docker.com). This service will be named... marines and will be on the `overmind` network.
+
+**Answer**
+
+```bash
+$ docker service create -d --name marines --replicas 2 --network overmind -e OC_USERNAME=root -e OC_PASSWD=123 42school/marine-squad
+```
+
+_Explanation_
+
+[42school/marine-squad service | Docker hub](https://hub.docker.com/r/42school/marine-squad)
 
 ***
 _References:_
