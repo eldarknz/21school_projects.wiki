@@ -1,33 +1,40 @@
 ## [Subject](https://github.com/eldarknz/21school_projects/blob/master/subjects/docker.en.pdf)
 ## Docker installation via Homebrew
+
 ```bash
-brew install docker docker-machine
+$ brew install docker docker-machine
 ```
+
 ```bash
-docker --version
+$ docker --version
 ```
 
 ## How to docker
-### 01. Create a virtual machine with docker-machine using the virtualbox driver, and named `Char`.
+### 01. Create a virtual machine with docker-machine using the `virtualbox` driver, and named `Char`.
 
 **Answer**
+
 ```bash
-docker-machine create -d virtualbox Char
+$ docker-machine create -d virtualbox Char
 ```
 _Explanation_
 
 [docker-machine create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
 
 How to check result?
+
 ```bash
-docker-machine ls
+$ docker-machine ls
 ```
+
 ### 02. Get the IP address of the `Char` virtual machine.
 
 **Answer**
+
 ```bash
-docker-machine ip Char
+$ docker-machine ip Char
 ```
+
 _Explanation_
 
 [docker-machine ip | Docker Documentation](https://docs.docker.com/machine/reference/ip/)
@@ -35,40 +42,52 @@ _Explanation_
 ### 03. Define the variables needed by your virtual machine `Char` in the general env of your terminal, so that you can run the docker ps command without errors. You have to fix all four environment variables with one command, and you are not allowed to use your shell’s builtin to set these variables by hand.
 
 **Answer**
+
 ```bash
-eval $(docker-machine env Char)
+$ eval $(docker-machine env Char)
 ```
 _Explanation_
 
 [docker-machine create | Docker Documentation](https://docs.docker.com/machine/reference/create/)
+
 How to check result?
+
 ```bash
-docker-machine ls
+$ docker-machine ls
 ```
+
 ### 04. Get the hello-world container from the Docker Hub, where it’s available.
 
 **Answer**
+
 ```bash
-docker pull hello-world:latest
+$ docker pull hello-world:latest
 ```
+
 _Explanation_
 
 [docker pull | Docker Documentation](https://docs.docker.com/engine/reference/commandline/pull/)
 
 How to check result?
+
 ```bash
-docker images
+$ docker images
 ```
+
 or
+
 ```bash
-docker image ls
+$ docker image ls
 ```
+
 ### 05. Launch the hello-world container, and make sure that it prints its welcome message, then leaves it.
 
 **Answer**
+
 ```bash
-docker run hello-world
+$ docker run hello-world
 ```
+
 If the command is completed successfully, you will see something like the following:
 
 ```
@@ -80,16 +99,21 @@ This message shows that your installation appears to be working correctly.
 For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
+
 Then you can see the list of running containers:
+
 ```bash
-docker ps -a
+$ docker ps -a
 ```
+
 ### 06. Launch an nginx container, available on Docker Hub, as a background task. It should be named `overlord`, be able to restart on its own, and have its 80 port attached to the 5000 port of `Char`. You can check that your container functions properly by visiting http://<ip-de-char>:5000 on your web browser.
 
 **Answer**
+
 ```bash
-docker run --name overlord -d -p 5000:80 --restart=always nginx
+$ docker run --name overlord -d -p 5000:80 --restart=always nginx
 ```
+
 _Explanation_
 
 [docker run | Docker Documentation](https://docs.docker.com/engine/reference/commandline/run/)
@@ -97,13 +121,17 @@ _Explanation_
 ### 07. Get the internal IP address of the overlord container without starting its shell and in one command.
 
 **Answer**
+
 ```bash
-docker inspect -f '{{.NetworkSettings.IPAddress}}' overlord
+$ docker inspect -f '{{.NetworkSettings.IPAddress}}' overlord
 ```
+
 or
+
 ```bash
-docker inspect overlord | grep IPAddress | tail -n1 | awk '{print $2}' | cut -d"\"" -f2
+$ docker inspect overlord | grep IPAddress | tail -n1 | awk '{print $2}' | cut -d"\"" -f2
 ```
+
 _Explanation_
 
 [docker inspect | Docker Documentation](https://docs.docker.com/engine/reference/commandline/inspect/)
@@ -111,8 +139,9 @@ _Explanation_
 ### 08. Launch a shell from an `alpine` container, and make sure that you can interact directly with the container via your terminal, and that the container deletes itself once the shell’s execution is done.
 
 **Answer**
+
 ```bash
-docker run -it --rm alpine /bin/sh
+$ docker run -it --rm alpine /bin/sh
 ```
 
 _Explanation_
@@ -122,23 +151,26 @@ _Explanation_
 ### 09. From the shell of a debian container, install via the container’s package manager everything you need to compile C source code and push it onto a git repo (of course, make sure before that the package manager and the packages already in the container are updated). For this exercise, you should only specify the commands to be run directly in the container.
 
 **Answer**
+
 ```bash
-apt-get update -y && apt-get upgrade -y
-apt-get install build-essential -y
-apt-get install git vim -y
+$ apt-get update -y && apt-get upgrade -y
+$ apt-get install build-essential -y
+$ apt-get install git vim -y
 ```
 
 _Explanation_
 
 First, run the container:
 ```bash
-docker run -it debian bash
+$ docker run -it debian bash
 ```
 
 How to check result?
+
 ```bash
-gcc --version
+$ gcc --version
 ```
+
 [InstallingCompilers](https://help.ubuntu.com/community/InstallingCompilers)
 
 > `build-essential` contains a list of packages which are essential for building Ubuntu packages including gcc compiler, make and other required tools.
@@ -146,9 +178,11 @@ gcc --version
 ### 10. Create a volume named `hatchery`.
 
 **Answer**
+
 ```bash
-docker volume create --name hatchery
+$ docker volume create --name hatchery
 ```
+
 _Explanation_
 
 [docker volume create | Docker Documentation (https://docs.docker.com/engine/reference/commandline/volume_create/)
@@ -156,14 +190,17 @@ _Explanation_
 [Use volumes | Docker Documentation](https://docs.docker.com/storage/volumes/)
 
 How to check result?
+
 ```bash
-docker volume ls
+$ docker volume ls
 ```
+
 ### 11. List all the Docker volumes created on the machine. Remember. VOLUMES.
 
 **Answer**
+
 ```bash
-docker volume ls
+$ docker volume ls
 ```
 
 [docker volume ls | Docker Documentation (https://docs.docker.com/engine/reference/commandline/volume_ls/)
@@ -171,14 +208,15 @@ docker volume ls
 ### 12. Launch a mysql container as a background task. It should be able to restart on its own in case of error, and the root password of the database should be `Kerrigan`. You will also make sure that the database is stored in the `hatchery` volume, that the container directly creates a database named `zerglings`, and that the container itself is named `spawning-pool`.
 
 **Answer**
+
 ```bash
-docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWORD=Kerrigan -e MYSQL_DATABASE=zerglings -v hatchery:/var/lib/mysql mysql --default-authentication-plugin=mysql_native_password
+$ docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWORD=Kerrigan -e MYSQL_DATABASE=zerglings -v hatchery:/var/lib/mysql mysql --default-authentication-plugin=mysql_native_password
 ```
 
 _Explanation_
 
 ```bash
-docker run --help:
+$ docker run --help:
 ```
 
 > `-e`, `--env list` — Set environment variables.
@@ -202,21 +240,25 @@ MySQL 8 changed the password authentication method. You're looking for the mysql
 Or you could use mysql 5.7
 
 **Alternative answer**
+
 ```bash
-docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWORD=Kerrigan -e MYSQL_DATABASE=zerglings -v hatchery:/var/lib/mysql mysql:5.7
+$ docker run -d --name spawning-pool --restart=on-failure:10 -e MYSQL_ROOT_PASSWORD=Kerrigan -e MYSQL_DATABASE=zerglings -v hatchery:/var/lib/mysql mysql:5.7
 ```
+
 If you want to try alternative answer (after checking main answer) you need to recreate volume `hatchery`. In another way you can get errors.
 
 ### 13. Print the environment variables of the `spawning-pool` container in one command, to be sure that you have configured your container properly.
 
 **Answer**
+
 ```bash
-docker exec spawning-pool env
+$ docker exec spawning-pool env
 ```
 
 **Alternative answer**
+
 ```bash
-docker inspect -f '{{.Config.Env}}' spawning-pool
+$ docker inspect -f '{{.Config.Env}}' spawning-pool
 ```
 
 ### 14. Launch a `wordpress` container as a background task, just for fun. The container should be named `lair`, its 80 port should be bound to the 8080 port of the virtual machine, and it should be able to use the `spawning-pool` container as a database service. You can try to access `lair` on your machine via a web browser, with the IP address of the virtual machine as a URL. Congratulations, you just deployed a functional Wordpress website in two commands!
@@ -224,9 +266,9 @@ docker inspect -f '{{.Config.Env}}' spawning-pool
 **Answer**
 
 ```bash
-docker network create appnet
-docker run -d --name lair --network appnet -p 8080:80 wordpress
-docker network connect appnet spawning-pool
+$ docker network create appnet
+$ docker run -d --name lair --network appnet -p 8080:80 wordpress
+$ docker network connect appnet spawning-pool
 ```
 
 _Explanation_
@@ -240,7 +282,7 @@ We connecting wordpress container with mysql container using bridge networks.
 [Bridge networks | Docker Documentation](https://docs.docker.com/network/bridge/)
 
 ```bash
-docker run --help
+$ docker run --help
 ```
 
 > `--network` — Connect a container to a network.
@@ -252,7 +294,7 @@ docker run --help
 About the network, see task 14 above.
 
 ```bash
-docker run -d --name roach-warden --network=appnet -p 8081:80 phpmyadmin/phpmyadmin
+$ docker run -d --name roach-warden --network=appnet -p 8081:80 phpmyadmin/phpmyadmin
 ```
 
 ### 16. Look up the `spawning-pool` container’s logs in real time without running its shell.
@@ -260,7 +302,7 @@ docker run -d --name roach-warden --network=appnet -p 8081:80 phpmyadmin/phpmyad
 **Answer**
 
 ```bash
-docker logs -f spawning-pool
+$ docker logs -f spawning-pool
 ```
 _Explanation_
 
@@ -277,13 +319,13 @@ _Explanation_
 **Answer**
 
 ```bash
-docker ps
+$ docker ps
 ```
 
 _Explanation_
 
 ```bash
-docker ps --help
+$ docker ps --help
 ```
 
 > Usage:	
@@ -307,13 +349,13 @@ docker ps --help
 **Answer**
 
 ```bash
-docker restart overlord
+$ docker restart overlord
 ```
 
 _Explanation_
 
 ```bash
-docker restart --help
+$ docker restart --help
 ```
 
 > Usage:	
@@ -330,10 +372,10 @@ docker restart --help
 **Answer**
 
 ```bash
-docker run -d --name Abathur -v ~/:/root -p 3000:3000 -it python:2-slim
-docker exec Abathur pip install flask
-echo 'from flask import Flask\n\napp = Flask(__name__)\n\n@app.route("/")\n@app.route("/index")\ndef index():\n    return "<h1 style=\"color: red\">Hello World!</h1>"\n\nif __name__ == "__main__":\n    app.run(host="0.0.0.0", port=3000)' > ~/app.py
-docker exec Abathur python /root/app.py
+$ docker run -d --name Abathur -v ~/:/root -p 3000:3000 -it python:2-slim
+$ docker exec Abathur pip install flask
+$ echo 'from flask import Flask\n\napp = Flask(__name__)\n\n@app.route("/")\n@app.route("/index")\ndef index():\n    return "<h1 style=\"color: red\">Hello World!</h1>"\n\nif __name__ == "__main__":\n    app.run(host="0.0.0.0", port=3000)' > ~/app.py
+$ docker exec Abathur python /root/app.py
 ```
 
 _Explanation_
@@ -349,13 +391,13 @@ How to check result?
 in browser:
 
 ```
-[ip Char]:3000
+$ [ip Char]:3000
 ```
 
 or 
 
 ```bash
-curl $(docker-machine ip Char):3000
+$ curl $(docker-machine ip Char):3000
 ```
 
 ### 20. Create a local swarm, the `Char` virtual machine should be its manager.
@@ -363,7 +405,7 @@ curl $(docker-machine ip Char):3000
 **Answer**
 
 ```bash
-docker swarm init --advertise-addr $(docker-machine ip Char)
+$ docker swarm init --advertise-addr $(docker-machine ip Char)
 ```
 
 _Explanation_
@@ -379,7 +421,7 @@ _Explanation_
 **Answer**
 
 ```bash
-docker-machine create -d virtualbox Aiur
+$ docker-machine create -d virtualbox Aiur
 ```
 
 _Explanation_
@@ -391,19 +433,19 @@ _Explanation_
 **Answer**
 
 ```bash
-docker swarm join-token worker
+$ docker swarm join-token worker
 ```
 
 _Output:_
 
-```bash
+```
 To add a worker to this swarm, run the following command:
 
     docker swarm join --token SWMTKN-1-1epwmg4t2xuv0l4utxbsfs75v3c20cc7r3tw52lb5af50r6j1w-b80jah33w41d6yezxr9m6tyln 192.168.99.107:2377
 
 ```
 
-Then copy `docker swarm join --token <span>your_swarm_token</span> <span>manager_node_ip_address</span>:2377`
+Then copy `docker swarm join --token your_swarm_token manager_node_ip_address:2377`
 
 Connect to Aiur from your local machine:
 
@@ -419,10 +461,15 @@ After the command has been executed successfully, you’ll see this response:
 This node joined a swarm as a worker.
 ```
 
-
-
 _Explanation_
 
+[docker-machine ssh | Docker Documentation:](https://docs.docker.com/engine/swarm/join-nodes/)
+
+[Join nodes to a swarm | Docker Documentation:](https://docs.docker.com/engine/swarm/join-nodes/#join-as-a-worker-node)
+
+[docker swarm join-token | Docker Documentation](https://docs.docker.com/engine/reference/commandline/swarm_join-token/)
+
+[How to Create a Cluster of Docker Containers](https://www.digitalocean.com/community/tutorials/how-to-create-a-cluster-of-docker-containers-with-docker-swarm-and-digitalocean-on-ubuntu-16-04)
 
 ***
 _References:_
