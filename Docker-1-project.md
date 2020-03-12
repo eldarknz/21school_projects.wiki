@@ -584,6 +584,40 @@ _Explanation_
 
 [42school/marine-squad service | Docker hub](https://hub.docker.com/r/42school/marine-squad)
 
+### 29. Display all the tasks of the marines service.
+
+**Answer**
+
+```bash
+$ docker service ps marines
+```
+
+_Explanation_
+
+[docker service ps | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_ps/)
+
+### 30. Increase the number of copies of the marines service up to twenty, because there’s never enough Marines to eliminate Zergs. (Remember to take a look at the tasks and logs of the service, you’ll see, it’s fun.).
+
+**Answer**
+
+```bash
+$ docker service scale -d marines=20
+```
+
+_Explanation_
+
+> `scale` — Scale one or multiple replicated services.
+
+[docker service scale | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_scale/)
+
+> Usage:
+>
+>```bash
+> docker service scale SERVICE=REPLICAS [SERVICE=REPLICAS...]
+>```
+>
+> `--detach` , `-d` — Exit immediately instead of waiting for the service to converge.
+
 ***
 _References:_
 
