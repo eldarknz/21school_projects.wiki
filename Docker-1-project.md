@@ -546,12 +546,29 @@ _Explanation_
 **Answer**
 
 ```bash
-$ docker service create -d --name engineering-bay --replicas 2 --network overmind -e OS_USERNAME=root -e OS_PASSWD=123 42school/engineering-bay
+$ docker service create -d --name engineering-bay --network overmind --replicas 2 -e OC_USERNAME=root -e OC_PASSWD=123 42school/engineering-bay
 ```
 
 _Explanation_
 
 [42school/engineering-bay service | Docker hub](https://hub.docker.com/r/42school/engineering-bay)
+
+### 27. Get the real-time logs of one the tasks of the engineering-bay service.
+
+**Answer**
+
+```bash
+$ docker service logs -f $(docker service ps engineering-bay -f "name=engineering-bay.1" -q)
+```
+
+_Explanation_
+
+[docker service ps | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_ps/)
+
+> The `name` filter matches on task names.
+> ```bash
+> $ docker service ps -f "name=redis.1" redis
+> ```
 
 ***
 _References:_
