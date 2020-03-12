@@ -225,7 +225,7 @@ $ docker run --help:
 
 > `/var/lib/mysql` is the default directory where MySQL container writes its files.
 
-[mysql | Docker Documentation:](https://hub.docker.com/_/mysql)
+[mysql | Docker hub:](https://hub.docker.com/_/mysql)
 
 >`MYSQL_ROOT_PASSWORD`<br>
 >This variable is mandatory and specifies the password that will be set for the MySQL root superuser account.
@@ -499,6 +499,34 @@ How to check result?
 
 ```bash
 $ docker network ls
+```
+
+### 24. Launch a `rabbitmq` SERVICE that will be named orbital-command. You should define a specific user and password for the RabbitMQ service, they can be whatever you want. This service will be on the `overmind` network.
+
+**Answer**
+
+```bash
+$ docker service create -d --name orbital-command --network overmind -e RABBITMQ_DEFAULT_USER=root -e RABBITMQ_DEFAULT_PASS=123 rabbitmq
+```
+
+_Explanation_
+
+[rabbitmq | Docker hub](https://hub.docker.com/_/rabbitmq)
+
+[docker service create | Docker Documentation](https://docs.docker.com/engine/reference/commandline/service_create/)
+
+[How to Create a Cluster of Docker Containers | Step 6](https://www.digitalocean.com/community/tutorials/how-to-create-a-cluster-of-docker-containers-with-docker-swarm-and-digitalocean-on-ubuntu-16-04)
+
+How to check result?
+
+```bash
+$ docker service ls
+```
+
+or
+
+```bash
+$ docker service ps [name_service]
 ```
 
 ***
