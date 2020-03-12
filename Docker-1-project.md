@@ -477,6 +477,12 @@ _Explanation_
 $ docker-machine ssh Aiur "docker swarm join --token $(docker swarm join-token worker -q) $(docker-machine ip Char):2377"
 ```
 
+How to check result?
+
+```bash
+$ docker node ls
+```
+
 ### 23. Create an overlay-type internal network that you will name `overmind`.
 
 **Answer**
@@ -488,6 +494,12 @@ $ docker network create -d overlay overmind
 _Explanation_
 
 [use overlay networks | Docker Documentation](https://docs.docker.com/network/overlay/)
+
+How to check result?
+
+```bash
+$ docker network ls
+```
 
 ***
 _References:_
