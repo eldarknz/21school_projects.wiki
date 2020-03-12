@@ -471,6 +471,24 @@ _Explanation_
 
 [How to Create a Cluster of Docker Containers](https://www.digitalocean.com/community/tutorials/how-to-create-a-cluster-of-docker-containers-with-docker-swarm-and-digitalocean-on-ubuntu-16-04)
 
+**Alternative answer**
+
+```bash
+$ docker-machine ssh Aiur "docker swarm join --token $(docker swarm join-token worker -q) $(docker-machine ip Char):2377"
+```
+
+### 23. Create an overlay-type internal network that you will name `overmind`.
+
+**Answer**
+
+```bash
+$ docker network create -d overlay overmind
+```
+
+_Explanation_
+
+[use overlay networks | Docker Documentation](https://docs.docker.com/network/overlay/)
+
 ***
 _References:_
 
