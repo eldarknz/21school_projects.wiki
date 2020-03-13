@@ -1,7 +1,7 @@
 ## [Subject](https://github.com/eldarknz/21school_projects/blob/master/subjects/docker.en.pdf)
 
 ## Navigation
-**[00_how_to_docker](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-%28in-work%29/_edit#how-to-docker)**<br>
+**[00_how_to_docker](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#how-to-docker)**<br>
 -- [01. Create a virtual machine with docker-machine using the virtualbox driver, and named Char](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project#01-create-a-virtual-machine-with-docker-machine-using-the-virtualbox-driver-and-named-char)<br>
 -- [02. Get the IP address of the Char virtual machine.](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project#02-get-the-ip-address-of-the-char-virtual-machine)<br>
 -- [03. Define the variables needed by your virtual machine Char in the general env of your terminal, so that you can run the docker ps command without errors. You have to fix all four environment variables with one command, and you are not allowed to use your shell’s builtin to set these variables by hand.](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project#03-define-the-variables-needed-by-your-virtual-machine-char-in-the-general-env-of-your-terminal-so-that-you-can-run-the-docker-ps-command-without-errors-you-have-to-fix-all-four-environment-variables-with-one-command-and-you-are-not-allowed-to-use-your-shells-builtin-to-set-these-variables-by-hand)<br>
