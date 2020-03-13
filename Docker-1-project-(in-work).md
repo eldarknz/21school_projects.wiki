@@ -742,6 +742,25 @@ _Explanation_
 
 **Answer**
 
+```
+# set the base image to alpine
+FROM alpine
+
+# set file author
+MAINTAINER hkayla
+
+# update and install tools required for project
+RUN apk update && apk upgrade && apk add vim
+
+# set the default app that will be executed when the container starts
+ENTRYPOINT vim 
+```
+> Useful links:
+>
+> [Dockerfile reference | Docker Documenation](https://docs.docker.com/engine/reference/builder/)
+>
+> [Alpine Linux apk command examples](https://www.cyberciti.biz/faq/10-alpine-linux-apk-command-examples/)
+
 ### Exercise 01: BYOTSS
 
 > **Description**
