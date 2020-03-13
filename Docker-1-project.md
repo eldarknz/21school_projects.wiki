@@ -1,4 +1,30 @@
 ## [Subject](https://github.com/eldarknz/21school_projects/blob/master/subjects/docker.en.pdf)
+
+## Navigation
+00_how_to_docker<br>
+-- [01. Create a virtual machine with docker-machine using the virtualbox driver, and named Char](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project#01-create-a-virtual-machine-with-docker-machine-using-the-virtualbox-driver-and-named-char)<br>
+-- [02. Get the IP address of the Char virtual machine.](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project#02-get-the-ip-address-of-the-char-virtual-machine)
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+-- [02. ]()
+01_dockerfiles<br>
+02_bonus<br>
+
 ## Docker installation via Homebrew
 
 ```bash
