@@ -40,8 +40,8 @@
 01_dockerfiles<br>
 -- [Exercise 00: vim/emacs](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#exercise-00-vimemacs)<br>
 -- [Exercise 01: BYOTSS](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#exercise-01-byotss)<br>
--- [Exercise 02: Exercise 02: Dockerfile in a Dockerfile... in a](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#02-exercise-02-dockerfile-in-a-dockerfile-in-a)<br>
--- [Exercise 03: ]()<br>
+-- [Exercise 02: Dockerfile in a Dockerfile... in a](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#exercise-02-dockerfile-in-a-dockerfile-in-a)<br>
+-- [Exercise 03: ... and bacon strips ... and bacon strips ...](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#exercise-03--and-bacon-strips--and-bacon-strips-)<br>
 <br>
 02_bonus<br>
 
