@@ -36,7 +36,13 @@
 -- [32. ]()<br>
 -- [33. ]()<br>
 -- [34. ]()<br>
+<br>
 01_dockerfiles<br>
+-- [Exercise 00: vim/emacs](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#exercise-00-vimemacs)<br>
+-- [Exercise 01: BYOTSS](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#exercise-01-byotss)<br>
+-- [Exercise 02: Exercise 02: Dockerfile in a Dockerfile... in a](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project-(in-work)#02-exercise-02-dockerfile-in-a-dockerfile-in-a)<br>
+-- [Exercise 03: ]()<br>
+<br>
 02_bonus<br>
 
 ## Docker installation via Homebrew
@@ -731,13 +737,15 @@ _Explanation_
 ### Exercise 00: vim/emacs
 
 > **Description**
+>
 > From an `alpine` image you’ll add to your container your favorite text editor, `vim` or `emacs`, that will launch along with your container.
 
 **Answer**
 
 ### Exercise 01: BYOTSS
 
-> **Description**<br>
+> **Description**
+>
 > From a `debian` image you will add the appropriate sources to create a `TeamSpeak` server, that will launch along with your container. It will be deemed valid if at least one user can connect to it and engage in a normal discussion (no far-fetched setup), so be sure to create your `Dockerfile` with the right options. Your program should get the sources when it builds, they cannot be in your repository.
 
 **!!!ATTENTION!!!**
@@ -745,10 +753,11 @@ _Explanation_
 
 **Answer**
 
-### 02. Exercise 02: Dockerfile in a Dockerfile... in a
+### Exercise 02: Dockerfile in a Dockerfile... in a
 Dockerfile ?.
 
 > **Description**
+>
 > You are going to create your first Dockerfile to containerize Rails applications. That’s a special configuration: this particular Dockerfile will be generic, and called in another Dockerfile, that will look something like this:
 > ```
 > FROM ft-rails:on-build
@@ -760,7 +769,11 @@ Dockerfile ?.
 
 **Answer**
 
-### 03. From an alpine image you’ll add to your container your favorite text editor, vim or emacs, that will launch along with your container.
+### Exercise 03: ... and bacon strips ... and bacon strips ... 
+
+> **Description**
+>
+>Docker can be useful to test an application that’s still being developed without polluting your libraries. You will have to design a Dockerfile that gets the development version of Gitlab - Community Edition installs it with all the dependencies and the necessary configurations, and launches the application, all as it builds. The container will be deemed valid if you can access the web client, create users and interact via GIT with this container (HTTPS and SSH). Obviously, you are not allowed to use the official container from Gitlab, it would be a shame...
 
 **Answer**
 
