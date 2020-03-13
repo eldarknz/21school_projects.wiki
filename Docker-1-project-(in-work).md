@@ -751,3 +751,5 @@ https://medium.com/@backslash112/start-a-remote-mysql-server-with-docker-quickly
 https://docs.docker.com/network/bridge/
 
 https://habr.com/ru/company/redmadrobot/blog/318866/
+
+https://medium.com/devschacht/praveen-durairaj-an-exhaustive-guide-to-writing-dockerfiles-for-node-js-web-apps-7b033bcc0b4f
