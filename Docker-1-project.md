@@ -4,24 +4,38 @@
 00_how_to_docker<br>
 -- [01. Create a virtual machine with docker-machine using the virtualbox driver, and named Char](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project#01-create-a-virtual-machine-with-docker-machine-using-the-virtualbox-driver-and-named-char)<br>
 -- [02. Get the IP address of the Char virtual machine.](https://github.com/eldarknz/21school_projects/wiki/Docker-1-project#02-get-the-ip-address-of-the-char-virtual-machine)
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
--- [02. ]()
+-- [03. ]()<br>
+-- [04. ]()<br>
+-- [05. ]()<br>
+-- [06. ]()<br>
+-- [07. ]()<br>
+-- [08. ]()<br>
+-- [09. ]()<br>
+-- [10. ]()<br>
+-- [11. ]()<br>
+-- [12. ]()<br>
+-- [13. ]()<br>
+-- [14. ]()<br>
+-- [15. ]()<br>
+-- [16. ]()<br>
+-- [17. ]()<br>
+-- [18. ]()<br>
+-- [19. ]()<br>
+-- [20. ]()<br>
+-- [21. ]()<br>
+-- [22. ]()<br>
+-- [23. ]()<br>
+-- [24. ]()<br>
+-- [25. ]()<br>
+-- [26. ]()<br>
+-- [27. ]()<br>
+-- [28. ]()<br>
+-- [29. ]()<br>
+-- [30. ]()<br>
+-- [31. ]()<br>
+-- [32. ]()<br>
+-- [33. ]()<br>
+-- [34. ]()<br>
 01_dockerfiles<br>
 02_bonus<br>
 
