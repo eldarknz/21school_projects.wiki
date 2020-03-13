@@ -804,3 +804,5 @@ https://habr.com/ru/company/redmadrobot/blog/318866/
 https://medium.com/devschacht/praveen-durairaj-an-exhaustive-guide-to-writing-dockerfiles-for-node-js-web-apps-7b033bcc0b4f
 
 https://habr.com/ru/company/ruvds/blog/439980/
+
+https://kapeli.com/cheat_sheets/Dockerfile.docset/Contents/Resources/Documents/index
