@@ -9,6 +9,21 @@ $ brew install docker docker-machine
 $ docker --version
 ```
 
+## If all Docker commands fail with "unable to resolve docker endpoint"
+
+[https://github.com/docker/for-win/issues/1746#issuecomment-494042246](https://github.com/docker/for-win/issues/1746#issuecomment-494042246)
+
+> Simple solution for unsetting
+>
+>```bash
+>$ eval "$(docker-machine env -u)"
+>```
+
+> Check after unset
+>```bash
+>env | grep DOCKER
+>```
+
 ## How to docker
 ### 01. Create a virtual machine with docker-machine using the `virtualbox` driver, and named `Char`.
 
