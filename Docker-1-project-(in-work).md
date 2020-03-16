@@ -759,10 +759,10 @@ ENTRYPOINT vim
 
 ```bash
 # How to build it?
-# docker build -t ex01 .
+# docker build -t ex00 .
 
 # How to run it?
-# docker run --rm ex01
+# docker run --rm -ti ex00
 ```
 
 > Useful links:
@@ -781,6 +781,14 @@ ENTRYPOINT vim
 >For the smarty-pants using the official docker image of TeamSpeak is strictly FORBIDDEN, and will get you -42.
 
 **Answer**
+
+```bash
+# How to build it?
+# docker build -t ex01 .
+
+# How to run it?
+# docker run --rm -p 9987:9987/udp -p 10011:10011 -p 30033:30033 ex01
+```
 
 ### Exercise 02: Dockerfile in a Dockerfile... in a Dockerfile ?
 
