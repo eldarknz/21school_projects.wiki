@@ -756,6 +756,15 @@ RUN apk update && apk upgrade && apk add vim
 # set the default app that will be executed when the container starts
 ENTRYPOINT vim 
 ```
+
+```bash
+# How to build it?
+# docker build -t ex01 .
+
+# How to run it?
+# docker run --rm ex01
+```
+
 > Useful links:
 >
 > [Dockerfile reference | Docker Documenation](https://docs.docker.com/engine/reference/builder/)
